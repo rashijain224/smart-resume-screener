@@ -1,0 +1,3 @@
+sample_jd = ("Looking for a Data Scientist or AI Engineer with experience in " 
+   "Deep Learning, Machine Learning, Spark, Docker, and Kubernetes. "
+    "Strong background in Statistics and cloud platforms is a plus.)
